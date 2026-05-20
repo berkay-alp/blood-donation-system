@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kan Bagis Sistemi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Bildirim Toast Alanı -->
+  <div id="toast"></div>
+
+  <div class="dashboard">
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <div>
+        <h1>🩸 Kan Bağış Sistemi</h1>
+        <p id="welcomeText">Hoş geldiniz</p>
+      </div>
+      <button onclick="logout()">Çıkış Yap</button>
+    </div>
+
+    <!-- ADMIN PANEL -->
+    <div class="card" id="adminPanel">
+      <h2>Yeni Bağış Kaydı</h2>
+      <input type="text" id="hospitalName" placeholder="Hastane" readonly />
+      <input type="text" id="cityName" placeholder="Şehir" readonly />
+      <input type="email" id="userEmail" placeholder="Kullanıcı Email" />
+      
+      <select id="bloodType">
+        <option value="">Kan Grubu Seç</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="0+">0+</option>
+        <option value="0-">0-</option>
+      </select>
+
+      <textarea id="note" placeholder="Bağış Notu"></textarea>
+      <button onclick="createDonation()">Bağış Ekle</button>
+    </div>
+
+    <!-- FİLTRE -->
+    <div class="card">
+      <h2>Bağış Arama</h2>
+      <input type="text" id="searchInput" placeholder="Kan grubu, email veya not ara..." />
+    </div>
+
+    <!-- LİSTE -->
+    <div class="card">
+      <h2>Bağış Kayıtları</h2>
+      <div id="donationList"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

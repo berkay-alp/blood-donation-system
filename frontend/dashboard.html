@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>
+    Kan Bagis Sistemi
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css"
+  />
+
+</head>
+
+<body>
+
+  <div id="toast"></div>
+
+  <div class="dashboard">
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+
+      <div>
+
+        <h1>
+          🩸 Kan Bagis Sistemi
+        </h1>
+
+        <p id="welcomeText">
+          Hosgeldiniz
+        </p>
+
+      </div>
+
+      <button onclick="logout()">
+        Cikis Yap
+      </button>
+
+    </div>
+
+
+    <!-- ADMIN PANEL -->
+    <div
+      class="card"
+      id="adminPanel"
+    >
+
+      <h2>
+        Yeni Bagis Kaydi
+      </h2>
+
+      <input
+        type="text"
+        id="hospitalName"
+        placeholder="Hastane"
+        readonly
+      />
+
+      <input
+        type="text"
+        id="cityName"
+        placeholder="Sehir"
+        readonly
+      />
+
+      <input
+        type="email"
+        id="userEmail"
+        placeholder="Kullanici Email"
+      />
+
+      <select id="bloodType">
+
+        <option value="">
+          Kan Grubu Sec
+        </option>
+
+        <option value="A+">
+          A+
+        </option>
+
+        <option value="A-">
+          A-
+        </option>
+
+        <option value="B+">
+          B+
+        </option>
+
+        <option value="B-">
+          B-
+        </option>
+
+        <option value="AB+">
+          AB+
+        </option>
+
+        <option value="AB-">
+          AB-
+        </option>
+
+        <option value="0+">
+          0+
+        </option>
+
+        <option value="0-">
+          0-
+        </option>
+
+      </select>
+
+      <textarea
+        id="note"
+        placeholder="Bagis Notu"
+      ></textarea>
+
+      <button onclick="createDonation()">
+        Bagis Ekle
+      </button>
+
+    </div>
+
+    <!-- FILTRE -->
+    <div class="card">
+
+      <h2>
+        Bagis Arama
+      </h2>
+
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Kan grubu, email veya not ara..."
+      />
+
+    </div>
+
+    <!-- LISTE -->
+    <div class="card">
+
+      <h2>
+        Bagis Kayitlari
+      </h2>
+
+      <div id="donationList">
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

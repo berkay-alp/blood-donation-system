@@ -1,0 +1,205 @@
+/* Genel Sıfırlama */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #8b0000, #c62828);
+  min-height: 100vh;
+  color: white;
+  padding: 20px;
+}
+
+/* Giriş/Kayıt Konteyneri (Gerekirse) */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Kart Tasarımları */
+.card {
+  background: white;
+  color: #333;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  margin: 0 auto 25px auto;
+}
+
+.card h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #b71c1c;
+}
+
+.card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #b71c1c;
+  font-size: 1.4rem;
+}
+
+/* Form Elemanları */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #fff;
+  color: #333;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #c62828;
+}
+
+input[readonly] {
+  background: #eee;
+  cursor: not-allowed;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* Butonlar */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #c62828;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background: #8e0000;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Linkler ve Metinler */
+a {
+  color: #c62828;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+p {
+  margin-top: 5px;
+  text-align: center;
+}
+
+/* Dashboard Alanı */
+.dashboard {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 10px 0;
+}
+
+/* Topbar Düzeni */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.3);
+  padding-bottom: 15px;
+}
+
+.topbar h1 {
+  color: white;
+  font-size: 1.8rem;
+}
+
+.topbar p {
+  text-align: left;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.topbar button {
+  width: auto;
+  padding: 10px 20px;
+  margin-top: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border: 1px solid white;
+}
+
+.topbar button:hover {
+  background: white;
+  color: #c62828;
+}
+
+/* Bağış Listesi Elemanları */
+#donationList {
+  margin-top: 20px;
+}
+
+.donation-item {
+  background: #f9f9f9;
+  color: #333;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  border-left: 5px solid #c62828;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.donation-item h3 {
+  color: #b71c1c;
+  margin-bottom: 10px;
+}
+
+.donation-item button {
+  margin-top: 10px;
+  margin-right: 10px;
+  width: auto;
+  padding: 8px 15px;
+  font-size: 14px;
+}
+
+/* Toast Bildirim Sistemi (Hata düzeltildi) */
+#toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #00c853;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.4s;
+  z-index: 9999;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
